@@ -1,0 +1,1 @@
+# aviator-analisador-pro
